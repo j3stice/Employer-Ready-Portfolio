@@ -37,7 +37,7 @@ function Hero() {
           </a>
 
           <a
-            href={`${process.env.PUBLIC_URL}/JusticeBrayboyResume.pdf`}
+            href={`${process.env.PUBLIC_URL}/JusticeBrayboyRM.pdf`}
             target="_blank"
             rel="noreferrer"
           >
